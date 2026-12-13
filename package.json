@@ -1,0 +1,24 @@
+{
+  "name": "api_autenticacion_v",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maidrivealonso-cmd/api_autenticacion_v.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/maidrivealonso-cmd/api_autenticacion_v/issues"
+  },
+  "homepage": "https://github.com/maidrivealonso-cmd/api_autenticacion_v#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
